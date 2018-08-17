@@ -32,4 +32,4 @@
 
 [Check # Column](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#check--column)
 
-[Donate/Support]((https://github.com/ScottUlmer/CSV-QFX/wiki/Donate)
+[Donate/Support](https://github.com/ScottUlmer/CSV-QFX/wiki/Donate-Support)
