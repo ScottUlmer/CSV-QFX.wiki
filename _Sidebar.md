@@ -31,3 +31,5 @@
 [Entry Type Column](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#entry-type-column)
 
 [Check # Column](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#check--column)
+
+[Donate/Support]((https://github.com/ScottUlmer/CSV-QFX/wiki/Donate)
