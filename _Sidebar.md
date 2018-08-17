@@ -13,3 +13,21 @@
 [Account Name](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#account-name)
 
 [Account Number](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#account-number)
+
+[Bank Number](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#bank-number)
+
+[Currency](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#currency)
+
+[Account Type](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#account-type)
+
+[Payee Column](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#payee-column)
+
+[Memo Column](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#memo-column)
+
+[Debits Column](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#debits-column)
+
+[Credits Column](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#credits-column)
+
+[Entry Type Column](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#entry-type-column)
+
+[Check # Column](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#check--column)
