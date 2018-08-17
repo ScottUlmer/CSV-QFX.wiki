@@ -10,6 +10,7 @@ Download Link:
 
 Features Added:
 
+* Can auto-detect the most common lay-outs for CSVs 
 * Deletes rows and columns that are all blank, even between the entries
 * Deletes spaces on dates to ensure dates are formatted correctly
 * Formats dates into MM/DD/YYYY format for Quicken
@@ -18,6 +19,7 @@ Features Added:
 * Converts .xlsx to .csv and then imports
 * Will accept serial dates as well as two-digit year dates
 * If payee/memo column has date, it removes the date
+* Has an option to auto delete CSV, and/or XLSX after conversion
 
 Bugs Patched:
 N/A
