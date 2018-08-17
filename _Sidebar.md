@@ -1,5 +1,7 @@
 ### [Home](https://github.com/ScottUlmer/CSV-QFX/wiki)
 
+### [Donate/Support](https://github.com/ScottUlmer/CSV-QFX/wiki/Donate-Support)
+
 ### [Setup](https://github.com/ScottUlmer/CSV-QFX/wiki/Setup)
 
 [DPI Scale](https://github.com/ScottUlmer/CSV-QFX/wiki/Setup#dpi-scale)
@@ -32,4 +34,3 @@
 
 [Check # Column](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#check--column)
 
-[Donate/Support](https://github.com/ScottUlmer/CSV-QFX/wiki/Donate-Support)
