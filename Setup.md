@@ -6,7 +6,12 @@ This is used to adjust where the window pops up on your screen. If you have a hi
 To check what your desktop settings are you can:
 1. Right click on your desktop
 2. Go to "Display"
-![](https://drive.google.com/open?id=1nNgotcntY7Hqp2AlmNa6banDQAY0NF8U)
-3. Then where it says "Scale and layout" type that number (except the % sign) into the CSV→QFX settings window.
-![](https://drive.google.com/open?id=1-Xz6nnUiyZ2kcQ-IwobPz-TOb5ds5sqq)
 
+[![desktop_RMB.png](https://s33.postimg.cc/nmjg3pfnj/desktop_RMB.png)](https://postimg.cc/image/ksgaq9dh7/)
+
+3. Then where it says "Scale and layout" type that number (except the % sign) into the CSV→QFX settings window.
+## 
+[![DPI_Scale.png](https://s33.postimg.cc/s75mj14m7/DPI_Scale.png)](https://postimg.cc/image/n8i44i0t7/)
+
+## Auto-Update
+This setting if enabled will allow the program to check for updates and will notify you if there is a new update avaiable for this program.
