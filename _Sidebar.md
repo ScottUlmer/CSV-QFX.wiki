@@ -1,6 +1,6 @@
 ### [Home](https://github.com/ScottUlmer/CSV-QFX/wiki)
 
-### [Donate/Support](https://github.com/ScottUlmer/CSV-QFX/wiki/Donate-Support)
+### [Donate/Support](https://github.com/ScottUlmer/CSV-QFX/wiki/Donate-and-Support)
 
 ### [Setup](https://github.com/ScottUlmer/CSV-QFX/wiki/Setup)
 
