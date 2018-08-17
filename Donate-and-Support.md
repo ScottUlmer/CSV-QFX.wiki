@@ -1,7 +1,7 @@
 ## Donate and/or Support Scott Ulmer
 Hello,
 
-First off a big thank you to any of you that donates. This software is freely created and distributed so there is no obligation to pay for my software. If you would like to thank me and support further development of this software you can give a donation to me via [PayPal](paypal.me/ScottAUlmer).
+First off a big thank you to any of you that donates. This software is freely created and distributed so there is no obligation to pay for my software. If you would like to thank me and support further development of this software you can give a donation to me via [PayPal](www.paypal.me/ScottAUlmer).
 
 If you want express personalized support  to your issue or you desire another feature to be added, I strongly suggest that you donate. I will however support people when available and add features if there is enough demand, but I will always prioritize people that have donated as my way to say thank you to them.
 
