@@ -8,6 +8,8 @@
 
 [Auto-Update](https://github.com/ScottUlmer/CSV-QFX/wiki/Setup#auto-update)
 
+[Delete-CSV](https://github.com/ScottUlmer/CSV-QFX/wiki/Setup#Delete-CSV)
+
 ### [New Account/Edit Account](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#new-account-window)
 
 [Auto-Detect](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#auto-detect)
