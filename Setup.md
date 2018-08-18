@@ -15,3 +15,9 @@ To check what your desktop settings are you can:
 
 ## Auto-Update
 This setting if enabled will allow the program to check for updates and will notify you if there is a new update avaiable for this program.
+
+## Delete CSV
+If you wish to have your CSV and/or XLSX file deleted once it is converted, enable this option. The default option is to **not** delete it just in case the conversion is bad, or if you want it for historical purposes.
+
+## Default Path
+If the default path is left blank then when you look for CSVs/XLSXs it will start the browse in the same folder as the EXE. Additionally it will save the QFX in that same folder. However, if you want to change the default location, and where the QFX is saved you can simply copy paste the folder path in the text box.
