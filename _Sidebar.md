@@ -4,13 +4,13 @@
 
 ### [Setup](https://github.com/ScottUlmer/CSV-QFX/wiki/Setup)
 
-[DPI Scale](https://github.com/ScottUlmer/CSV-QFX/wiki/Setup#dpi-scale)
+* [DPI Scale](https://github.com/ScottUlmer/CSV-QFX/wiki/Setup#dpi-scale)
 
-[Auto-Update](https://github.com/ScottUlmer/CSV-QFX/wiki/Setup#auto-update)
+* [Auto-Update](https://github.com/ScottUlmer/CSV-QFX/wiki/Setup#auto-update)
 
-[Delete CSV](https://github.com/ScottUlmer/CSV-QFX/wiki/Setup#delete-csv)
+* [Delete CSV](https://github.com/ScottUlmer/CSV-QFX/wiki/Setup#delete-csv)
 
-[Default Path](https://github.com/ScottUlmer/CSV-QFX/wiki/Setup#default-path)
+* [Default Path](https://github.com/ScottUlmer/CSV-QFX/wiki/Setup#default-path)
 
 ### [New Account/Edit Account](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#new-account-window)
 
