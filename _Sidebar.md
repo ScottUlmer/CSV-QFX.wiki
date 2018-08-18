@@ -14,28 +14,28 @@
 
 ### [New Account/Edit Account](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#new-account-window)
 
-[Auto-Detect](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#auto-detect)
+* [Auto-Detect](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#auto-detect)
 
-[Account Name](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#account-name)
+* [Account Name](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#account-name)
 
-[Account Number](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#account-number)
+* [Account Number](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#account-number)
 
-[Bank Number](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#bank-number)
+* [Bank Number](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#bank-number)
 
-[Currency](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#currency)
+* [Currency](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#currency)
 
-[Account Type](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#account-type)
+* [Account Type](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#account-type)
 
-[Payee Column](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#payee-column)
+* [Payee Column](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#payee-column)
 
-[Memo Column](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#memo-column)
+* [Memo Column](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#memo-column)
 
-[Debits Column](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#debits-column)
+* [Debits Column](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#debits-column)
 
-[Credits Column](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#credits-column)
+* [Credits Column](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#credits-column)
 
-[Entry Type Column](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#entry-type-column)
+* [Entry Type Column](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#entry-type-column)
 
-[Check # Column](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#check--column)
+* [Check # Column](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#check--column)
 
 ### [About](https://github.com/ScottUlmer/CSV-QFX/wiki/About)
