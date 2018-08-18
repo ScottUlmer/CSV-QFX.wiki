@@ -8,7 +8,9 @@
 
 [Auto-Update](https://github.com/ScottUlmer/CSV-QFX/wiki/Setup#auto-update)
 
-[Delete-CSV](https://github.com/ScottUlmer/CSV-QFX/wiki/Setup#Delete-CSV)
+[Delete CSV](https://github.com/ScottUlmer/CSV-QFX/wiki/Setup#delete-csv)
+
+[Default Path](https://github.com/ScottUlmer/CSV-QFX/wiki/Setup#default-path)
 
 ### [New Account/Edit Account](https://github.com/ScottUlmer/CSV-QFX/wiki/New-Account#new-account-window)
 
